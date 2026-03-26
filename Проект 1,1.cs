@@ -1,0 +1,17 @@
+Console.WriteLine("Hello, World!");
+Console.Title = "Работа 1";
+Console.WriteLine("C# --- это современный, с открытым исходным кодом, объектный язык программирования.");
+Console.Write("Нажми любую клавишу...");
+Console.ReadKey();
+Console.Clear();
+Console.ForegroundColor = ConsoleColor.Cyan;
+Console.WriteLine("C# --- это современный,");
+Console.ForegroundColor = ConsoleColor.Green;
+Console.WriteLine("с открытым исходным кодом,");
+Console.ForegroundColor = ConsoleColor.Yellow;
+Console.WriteLine("объектно-ориентированный");
+Console.ForegroundColor = ConsoleColor.Red;
+Console.WriteLine("язык программирования.");
+Console.ResetColor(); 
+Console.Write("\nНажми любую клавишу для завершения...");
+Console.ReadKey();
